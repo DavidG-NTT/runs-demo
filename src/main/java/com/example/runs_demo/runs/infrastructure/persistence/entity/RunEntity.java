@@ -1,6 +1,6 @@
-package com.example.runs_demo.runs.model;
+package com.example.runs_demo.runs.infrastructure.persistence.entity;
 
-import com.example.runs_demo.openapi.model.Difficulty;
+import com.example.runs_demo.runs.domain.model.Difficulty;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -14,7 +14,7 @@ import java.util.UUID;
 @NoArgsConstructor
 @Entity
 @Table(name = "runs")
-public class Run {
+public class RunEntity {
 
     @Id
     @Column(name = "run_id")
